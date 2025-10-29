@@ -1,0 +1,74 @@
+html,body {
+    font-family: "Inter", Arial;
+    margin: 0;
+}
+
+img {
+    display: block;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+/* header {
+    background-color: #ccc;
+} */
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation img{
+    width: 48px;
+    height: 48px;
+}
+
+.navigation a {
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+.button {
+    background-color: #5B20C7;
+    color: #fff;
+    border-radius: 8px;
+    padding: 4px 24px;
+}
+
+.section-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text {
+    max-width: 50%;
+}
+
+.judul {
+    font-size: 26px;
+    font-size: 65px;
+    margin-bottom:-1px; ;
+}
+
+.btn{
+    background-color: #5B20C7;
+    color: #fff9f9;
+    max-width: 29%;
+    text-align: center;
+    height: 34px;
+    padding-top: 11px;
+    font-size: 22px;
+}
+
+.purple {
+    color: #5B20C7;
+}
+
+
